@@ -19,12 +19,12 @@
   },
   "homepage": "https://github.com/TomGower/advent-of-code-2020#readme",
   "dependencies": {
-    "@datastructures-js/priority-queue": "^6.3.0",
+    "@datastructures-js/priority-queue": "^6.4.0",
     "@dev-syco/quick-math": "^1.0.14",
     "@graph-algorithm/minimum-cut": "^2.0.0",
     "lodash": "^4.17.21"
   },
   "devDependencies": {
-    "@types/node": "^20.17.12"
+    "@types/node": "^26.6.11"
   }
 }
