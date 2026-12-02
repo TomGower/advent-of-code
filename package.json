@@ -1,5 +1,5 @@
 {
-  "name": "advent-of-code-2020",
+  "name": "advent-of-code",
   "version": "1.0.0",
   "description": "",
   "main": "day01.js",
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TomGower/advent-of-code-2020.git"
+    "url": "git+https://github.com/TomGower/advent-of-code.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/TomGower/advent-of-code-2020/issues"
+    "url": "https://github.com/TomGower/advent-of-code/issues"
   },
-  "homepage": "https://github.com/TomGower/advent-of-code-2020#readme",
+  "homepage": "https://github.com/TomGower/advent-of-code#readme",
   "dependencies": {
     "@datastructures-js/priority-queue": "^6.4.0",
     "@dev-syco/quick-math": "^1.0.14",
