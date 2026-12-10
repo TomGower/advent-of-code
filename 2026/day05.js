@@ -52,7 +52,43 @@ console.time('p1');
 console.log('the answer to Part One may be', partOne());
 console.timeEnd('p1');
 
-function partTwo() {}
+function partTwo() {
+  const distinctValues = new Set();
+  let values = new Set([0]);
+  while (values.size > 0) {
+    const nextValues = new Set();
+    for (const v of values) {
+      if (distinctValues.has(v)) continue;
+      distinctValues.add(v);
+      const v1 = v * 9;
+      if (v1 < 10000) nextValues.add(v1);
+      let v2 = v.toString();
+      if (v2.length === 1) {
+        nextValues.add(0);
+      } else {
+        nextValues.add(+v2.slice(0, -1));
+      }
+      const v3 = parseInt(v.toString(8));
+      if (v3 < 10000) nextValues.add(v3);
+      nextValues.add(Math.floor(v / 2));
+      const v4 = '' + v + 9;
+      if (v4.length < 5) nextValues.add(+v4);
+      const v5 = v.toString().replaceAll('0', '1');
+      nextValues.add(+v5);
+      const v6 = v * 7;
+      if (v6 < 10000) nextValues.add(v6);
+      const v7 = '' + v + 5;
+      if (v7.length < 5) nextValues.add(+v7);
+      const v8 = v.toString().replaceAll('1', '9');
+      nextValues.add(+v8);
+    }
+    values = nextValues;
+  }
+  for (const v of values) {
+    distinctValues.add(v);
+  }
+  return [...distinctValues].reduce((acc, curr) => acc + curr, 0);
+}
 
 console.time('p2');
 console.log('the answer to Part Two may be', partTwo());
